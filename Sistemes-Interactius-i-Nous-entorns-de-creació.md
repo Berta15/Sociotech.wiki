@@ -1,4 +1,4 @@
-Welcome to the hola wiki!
+### Welcome to the hola wiki!
 
 # Sistemes Interactius i Nous entorns de creació
 ### Subtitol
