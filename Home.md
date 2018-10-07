@@ -3,7 +3,7 @@ Welcome to the hola wiki!
 # Sistemes Interactius i Nous entorns de creació
 ### Subtitol
 
-/play secret 
+:cat:
 
 https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
