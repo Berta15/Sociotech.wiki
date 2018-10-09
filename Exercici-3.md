@@ -2,6 +2,8 @@
 
 Fins a quin punt les nostres vides estan "algorimitzades" i fer alguna cosa al respecte com: desalgorimitzades o superalgorimitzades. Portar un registre.
 
+______
+
 **Contestar whatsapp**
 
 1. Agafo el mòbil.
