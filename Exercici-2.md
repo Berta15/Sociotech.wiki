@@ -31,4 +31,9 @@ ___
 | Anar a piano / Tornar a casa       | 27 de Setembre | No agafar el bus, anar caminant. La gent li molesta que vagis lenta |
 | Anar a la Massana / Tornar a casa  | 28 de Setembre |Cambiar de ruta sense mirar l'hora. Et fixes amb tot el que t'envolta |
 | Treure a passejar la meva gossa    | 29 de Setembre | Ella camina bastant lenta i veig la gent del meu voltant que ens va avançant ràpidament i ens vol passar. |
+| Llegir text | 29 de Setembre | Treure-l imprès. Noto el contrast amb Twitter i facebook on tot és efimer |
+| Relfexions | 30 de Setembre | Apuntar Reflexions |
+| Anar a la Massana / Tornar a casa | 1 d'Octubre | Anar-hi amb bastant temps d'antel·lació i anar caminant |
+| Contestar Missatges lentament | 1 d'Octure | La gent s'enfada i és molt difícil conseguir-ho |
+| Reflexions | 2 d'Octubre | Apuntar Reflexions
 
