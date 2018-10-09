@@ -12,7 +12,7 @@ Jo he seleccionat primera, la lentitud.
 ![](https://icon-icons.com/icons2/1465/PNG/128/491turtle_100691.png)
 ___
 
-**Reflexions**
+**REFLEXIONS**
 
 1. Més lentitud = a més temps per pensar.
 2. Més temps per pensar = pots corregir els teus errors.
@@ -24,4 +24,11 @@ ___
 8. És molt difícil no estar pendent de l'hora que és en cada moment. El fet de saber l'hora ens condiciona molt a l'hora de fer les coses.
 
 **REGISTRE**
+
+| Acció                              |  Dia           | Observacions               |
+| -------------                      |:-------------: | ------------------         |
+| Tornar a casa sense mirar la hora  | 26 de Setembre | L'hora ens condiciona molt |
+| Anar a piano / Tornar a casa       | 27 de Setembre | No agafar el bus, anar caminant. La gent li molesta que vagis lenta |
+| Anar a la Massana / Tornar a casa  | 28 de Setembre |Cambiar de ruta sense mirar l'hora. Et fixes amb tot el que t'envolta |
+| Treure a passejar la meva gossa    | 29 de Setembre | Ella camina bastant lenta i veig la gent del meu voltant que ens va avançant ràpidament i ens vol passar. |
 
