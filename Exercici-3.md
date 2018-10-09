@@ -110,3 +110,81 @@ la boca
 14. Et pentines
 15. Obres la porta
 16. Surts
+
+**Estres**
+
+1. Estic estressada
+2. Vaig a la cuina
+3. Obro l'armari
+4. Miro el que hi ha
+5. Agafo galetes
+6. Me les menjo
+7. Tinc més gana
+8. Torno a repetir-ho
+
+**Rentar els plats**
+
+1. Posar els plats a la pica
+2. Passar-los aigua
+3. Agafar l'esponja i posar-li sabó
+4. Rentar els plats amb sabó
+5. Deixar-los al costat
+6. Assecar-los amb un drap
+7. Guardar-los
+
+**Travessar el carrer**
+
+1. Mirar semàfor
+2. Esperar fins que es posi verd
+3. Mirar a la dreta i a l'esquerra
+4. Creuar quan estigui en verd.
+
+**Tocar el piano**
+
+1. Posar partitura a sobre
+2. Asseure's en la banqueta
+3. Mirar si està a l'altura correcta
+4. Mirar partitura
+6. Començar a tocar les tecles
+7. Mirar partitura per anar seguint les notes
+8. Repetir fins a acabar la peça
+
+**Mirar pel·lícula**
+
+1. Asseurem en el sofà
+2. Agafar comandament tele
+3. Encendre la tele
+4. Posar Netflix
+5. Buscar pel·lícula de comèdia
+6. Triar una pel·lícula
+7. Donar-li al play
+8. Mirar pel·lícula
+
+**Passejar el gos**
+
+1. Buscar la corretja
+2. Posar la corretja a la lili
+3. Obrir la porta
+4. Prémer botó de l'ascensor
+5. Pujar ascensor
+6. Prémer el boto 0
+7. Obrir porta per sortir de l'edifici
+8. Passejar
+9. Passar pel restaurant
+10. Tornar cap a casa
+11. Saludar al porter
+12. Tornar a pujar a casa
+
+**Rentar-te les dents**
+
+1. Agafar el raspall de dents.
+2. Mullar-ho una mica.
+3. Posar-li pasta dental.
+5. Portar-ho cap a les dents.
+6. Raspallar-se d'adalt cap avall
+7. Repetir el pas anterior quantes vegades sigui necessari.
+8. Prendre aigua sense empassar-la.
+9. Escopir l'aigua.
+10. Rentar bé el raspall i assecar-ho bé
+11. Eixugar-se la boca i les mans amb una tovallola.
+
