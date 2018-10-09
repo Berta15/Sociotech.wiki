@@ -64,3 +64,49 @@ la boca
 3. Posar l'alarma.
 4. Tapar-me amb el llençol
 5. Tancar els ulls
+
+**Carregar un mòbil**
+
+1. Buscar el carregador
+2. Agafar el Carregador
+3. Agafar el mòbil 
+4. Posar l'endoll 
+5. Connectar en el mòbil
+5. Esperar al fet que es posi a carregar
+6. Posar-ho en un lloc segur
+
+**Rentar-se les mans**
+
+1. Obrir l'aixeta d'aigua.
+2. Mullar-se les mans.
+3. Aplicar-se sabó.
+4. Esbandir-se les mans.
+5. Tancar l'aixeta d'aigua.
+6. Eixugar-se les mans amb una tovallola
+
+**Desar un arxiu**
+
+1. Seleccionar “arxiu” 
+2. Després tria l'opció de “guardar com” 
+3. Selecciona la carpeta en què desitges guardar-la 
+4. Escriu un títol per al teu nou arxiu 
+5. Acabem posant a “guardar”
+
+**Duchar-te**
+
+1. Entres al bany.
+2. Tanques la porta.
+3. Et desvesteixes.
+4. Obres l'aixeta
+5. Et mulles el cos.
+6. T'ensabones el cos.
+7. Després el cabell
+8. Aclareixes el cos i el cabell
+9. Tanques l'aixeta
+10. Surts i agafes una tovallola
+11. T'eixugues
+12. Et vesteixes
+13. T'eixugues el cabell amb una altra tovallola
+14. Et pentines
+15. Obres la porta
+16. Surts
