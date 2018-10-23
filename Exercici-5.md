@@ -1,3 +1,8 @@
+#### ENUNCIAT
+Escriure 5 arguments a favor i 5 arguments en contra de les grans empreses per fer un debat a classe.
+
+_____
+
 A Favor:
 
 *  La informació es rápida i extensa
