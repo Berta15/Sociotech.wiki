@@ -17,7 +17,6 @@ Smell of data - Leanne Wijnsma i Froukje Tan (2016) Aquest difusor d'olor en for
 Strangers Visions- Heather Dewwy-Hagborg (2012-2013) L'artista crea una sèrie de retrats en 3D de complets estranys, reconstruïts a partir del que ella anomena "rastres genètics", que poden ser burilles de cigar o un xiclet. Aquests rastres genètics els podem entendre com "metadades" que anem deixant sense adonar-nos en el transcurs de les nostres activitats quotidianes. També planteja qüestions sobre la intimitat.
 
 ![img_27252131wew](https://user-images.githubusercontent.com/43726665/51203643-db837d00-1901-11e9-82e0-2e35f940fa99.jpg)
-![img_27262131wew](https://user-images.githubusercontent.com/43726665/51203644-dc1c1380-1901-11e9-838e-45cfeb2f2a94.jpg)
 ![img_27272131wew](https://user-images.githubusercontent.com/43726665/51203645-dc1c1380-1901-11e9-929b-21e8e7d23198.jpg)
 ![img_27292131wew](https://user-images.githubusercontent.com/43726665/51203646-dc1c1380-1901-11e9-85f3-8ad2bbc79950.jpg)
 ![img_27302131wew](https://user-images.githubusercontent.com/43726665/51203648-dc1c1380-1901-11e9-9932-ee23a19e59bd.jpg)
