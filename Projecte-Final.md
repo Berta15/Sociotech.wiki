@@ -1,4 +1,4 @@
-# MÉS ENLLÀ DE LES DADES
+# Més enllà de les dades 
 
 El concepte parteix de la investigació sobre les metadades. L'etimologia d'aquest terme consta de dues paraules, una grega i una altra llatina. D'una banda la paraula grega "meta", que significa després o més enllà de, i d'altra banda el vocable llatí "datum", que significa dada. Així mateix, es forma l'expressió metadades com més enllà de les dades. En el llibre de "Understanding metadata: what is metadata, and what is it for?" Jenn Riley ens explica que les metadades estan presents en el nostre dia a dia. Alguns exemples propers a nosaltres serien: Spotify, YouTube, Google, Amazon, Wikipedia, Facebook, Pinterest o Twitter són serveis que, en bona part, funcionen gràcies a les metadades. Per exemple, quan escoltem una cançó a Spotify aquestes són descrites amb les propietats com: títol, autor, àlbum, entre d'altres. Sense aquest mètode d'estructurar les empreses no podrien assolir els seus objectius i coses com la recerca, la venda o inclús la recuperació de les coses es convertiria en un caos.
 
